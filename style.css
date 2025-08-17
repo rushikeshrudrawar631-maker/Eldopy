@@ -1,0 +1,96 @@
+/* Eldopy Design Tokens & Style Guide */
+:root {
+  /* Colors */
+  --color-primary: #0B3D91;
+  --color-accent: #00A3E0;
+  --color-cta: #F59E0B;
+  --color-white: #FFFFFF;
+  --color-card-gray: #F4F6F9;
+  --color-dark-bg: #0F1724;
+  /* Typography */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-h1: 32px;
+  --font-h2: 24px;
+  --font-body: 16px;
+  --font-small: 14px;
+  /* Radii & Shadows */
+  --radius-2xl: 20px;
+  --shadow-card: 0 4px 24px rgba(11,61,145,0.08);
+  --shadow-glass: 0 2px 12px rgba(0,163,224,0.10);
+  /* Spacing */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  /* Tap Target */
+  --tap-target: 44px;
+}
+
+[data-theme="dark"] {
+  --color-primary: #0B3D91;
+  --color-accent: #00A3E0;
+  --color-cta: #F59E0B;
+  --color-white: #0F1724;
+  --color-card-gray: #1A2233;
+  --color-dark-bg: #0F1724;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--color-card-gray);
+  color: var(--color-primary);
+  min-width: 100vw;
+  max-width: 100vw;
+  min-height: 100vh;
+  max-height: 100vh;
+  box-sizing: border-box;
+}
+
+@media (max-width: 390px) {
+  body {
+    min-width: 100vw;
+    max-width: 100vw;
+  }
+}
+
+@media (max-height: 844px) {
+  body {
+    min-height: 100vh;
+    max-height: 100vh;
+  }
+}
+
+#app {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Utility classes */
+.rounded-2xl {
+  border-radius: var(--radius-2xl);
+}
+.shadow-card {
+  box-shadow: var(--shadow-card);
+}
+.shadow-glass {
+  box-shadow: var(--shadow-glass);
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.18);
+}
+.tap-target {
+  min-width: var(--tap-target);
+  min-height: var(--tap-target);
+}
+.focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Hide scrollbars for mobile look */
+::-webkit-scrollbar {
+  display: none;
+}
